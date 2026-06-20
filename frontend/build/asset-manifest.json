@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a08dbd92.css",
+    "main.js": "/static/js/main.1849f620.js",
+    "static/media/bg1.gif": "/static/media/bg1.d40c9e5ff5653f4db1dc.gif",
+    "static/media/bggg.png": "/static/media/bggg.d5b4d9a22a8a21f388f1.png",
+    "static/media/bg6.png": "/static/media/bg6.ed6124522f73905b9928.png",
+    "static/media/images.png": "/static/media/images.54213c75162fc0c63965.png",
+    "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.2a2d37bf7680d86811db.ttf",
+    "static/media/logo.png": "/static/media/logo.83cd9561d186b832a3cb.png",
+    "static/media/Ettlora-PKz3d.otf": "/static/media/Ettlora-PKz3d.de837d0f71f6bb13a02b.otf",
+    "static/media/closs.png": "/static/media/closs.93d6ee0d549576499fe6.png",
+    "static/media/MYRIADPRO-REGULAR.OTF": "/static/media/MYRIADPRO-REGULAR.6c518fcde55bd3397d56.OTF",
+    "static/media/glsnecb.ttf": "/static/media/glsnecb.65fb78cf95f54f04ef27.ttf",
+    "static/media/GreatVibes-Regular-webfont.ttf": "/static/media/GreatVibes-Regular-webfont.590895f0d094fbfafff7.ttf",
+    "static/media/Maiandra-Font.ttf": "/static/media/Maiandra-Font.a4913e2ab8f7199823ab.ttf",
+    "static/media/passport.png": "/static/media/passport.9280d3f109400d6d323b.png",
+    "static/media/AftaSansThin-Regular.otf": "/static/media/AftaSansThin-Regular.8dd0933234eaf0d82837.otf",
+    "index.html": "/index.html",
+    "main.a08dbd92.css.map": "/static/css/main.a08dbd92.css.map",
+    "main.1849f620.js.map": "/static/js/main.1849f620.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a08dbd92.css",
+    "static/js/main.1849f620.js"
+  ]
+}

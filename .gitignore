@@ -1,0 +1,24 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Secrets & environment
+backend/.env
+.env
+.env.*
+
+# OS & editor
+.DS_Store
+*.log
+
+# Cursor / server runtime (not project source)
+.cursor/
+.cursor-server/
+.pm2/
+
+# User shell/cache
+.cache/
+.local/
+.npm/
+.bash_history
+.ssh/

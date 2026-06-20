@@ -1,0 +1,368 @@
+import dataEn from '../dataEn';
+import dataKin from '../dataKin';
+import { language } from '../tools/language';
+import { PhotoIcon, UserCircleIcon } from '@heroicons/react/24/solid';
+
+const data = language === 'en' ? dataEn : dataKin;
+
+function AddChristian() {
+  return (
+    <div className="content">
+      <form>
+        <div className="space-y-12">
+          <div className="border- mx-8 my-8 border-gray-900/10 pb-12">
+            <h2 className="text-base font-semibold leading-7 text-gray-900">Personal Information</h2>
+            <p className="mt-1 text-sm leading-6 text-gray-600">Use current information of christian.</p>
+
+            <div className="border border-solid rounded-lg px-8 py-8  mt-10 grid grid-cols-1 gap-x-9 gap-y-9 sm:grid-cols-12">
+              {/* Personal Information Fields */}
+              <div className="sm:col-span-3">
+                <label htmlFor="first-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  First name
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="first-name"
+                    id="first-name"
+                    autoComplete="given-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+            
+              <div className="sm:col-span-3">
+                <label htmlFor="last-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  Last name
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="last-name"
+                    id="last-name"
+                    autoComplete="family-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="father-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  Father's name
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="father-name"
+                    id="father-name"
+                    autoComplete="father-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="mother-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  Mother's name
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="mother-name"
+                    id="mother-name"
+                    autoComplete="mother-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="mother-name" className="block text-sm font-medium leading-6 text-gray-900">
+                 Phone 
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="mother-name"
+                    id="mother-name"
+                    autoComplete="mother-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+              <div className="sm:col-span-3">
+                <label htmlFor="mother-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  Email
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="mother-name"
+                    id="mother-name"
+                    autoComplete="mother-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+              <div className="sm:col-span-3">
+                <label htmlFor="chapel-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  National Id
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="chapel-name"
+                    id="chapel-name"
+                    autoComplete="chapel-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="baptism-date" className="block text-sm font-medium leading-6 text-gray-900">
+                  Birth Date
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="date"
+                    name="baptism-date"
+                    id="baptism-date"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="marital-status" className="block text-sm font-medium leading-6 text-gray-900">
+                  Marital Status
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="marital-status"
+                    name="marital-status"
+                    autoComplete="marital-status"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Divorced</option>
+                    <option>Widowed</option>
+                  </select>
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="spouse-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  Spouse's name
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="spouse-name"
+                    id="spouse-name"
+                    autoComplete="spouse-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+
+              {/* Address Fields */}
+              <div className="sm:col-span-3">
+                <label htmlFor="region" className="block text-sm font-medium leading-6 text-gray-900">
+                  Status
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="region"
+                    name="region"
+                    autoComplete="region"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Active</option>
+                    <option>Inactive</option>
+                    <option>Nolonger</option>
+                    <option>Temporary</option>
+                  </select>
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="postal-code" className="block text-sm font-medium leading-6 text-gray-900">
+                  Gender
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="district"
+                    name="district"
+                    autoComplete="district"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Male</option>
+                    <option>Female</option>
+                  </select>
+                </div>
+              </div>
+              
+              
+            </div>
+          </div>
+
+          <div className="border- mx-8 my-8 border-gray-900/10 pb-12">
+            <h2 className="text-base font-semibold leading-7 text-gray-900">Personal Address Information</h2>
+            <p className="mt-1 text-sm leading-6 text-gray-600">Use current address of christian.</p>
+
+            <div className="border border-solid rounded-lg px-8 py-8  mt-10 grid grid-cols-1 gap-x-9 gap-y-9 sm:grid-cols-12">
+              {/* Address Information Fields */}
+              <div className="sm:col-span-3">
+                <label htmlFor="chapel-name" className="block text-sm font-medium leading-6 text-gray-900">
+                  Chapel name
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="chapel-name"
+                    id="chapel-name"
+                    autoComplete="chapel-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+              <div className="sm:col-span-3">
+                <label htmlFor="spouse-name" className="block text-sm font-medium leading-6 text-gray-900">
+                 Evangelical Team
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="text"
+                    name="spouse-name"
+                    id="spouse-name"
+                    autoComplete="spouse-name"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+              <div className="sm:col-span-3">
+                <label htmlFor="baptism-date" className="block text-sm font-medium leading-6 text-gray-900">
+                   Baptism Date
+                </label>
+                <div className="mt-2">
+                  <input
+                    type="date"
+                    name="baptism-date"
+                    id="baptism-date"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+                  />
+                </div>
+              </div>
+
+             
+
+             
+
+              {/* Address Fields */}
+              <div className="sm:col-span-3">
+                <label htmlFor="region" className="block text-sm font-medium leading-6 text-gray-900">
+                  Province
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="region"
+                    name="region"
+                    autoComplete="region"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Kicukiro</option>
+                    <option>Gisozi</option>
+                  </select>
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="postal-code" className="block text-sm font-medium leading-6 text-gray-900">
+                  District
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="district"
+                    name="district"
+                    autoComplete="district"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Kicukiro</option>
+                    <option>Gisozi</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div className="sm:col-span-3">
+                <label htmlFor="sector" className="block text-sm font-medium leading-6 text-gray-900">
+                  Sector
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="sector"
+                    name="sector"
+                    autoComplete="sector"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Kicukiro</option>
+                    <option>Gisozi</option>
+                  </select>
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="cell" className="block text-sm font-medium leading-6 text-gray-900">
+                  Cell
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="cell"
+                    name="cell"
+                    autoComplete="cell"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Kicukiro</option>
+                    <option>Gisozi</option>
+                  </select>
+                </div>
+              </div>
+
+              <div className="sm:col-span-3">
+                <label htmlFor="village" className="block text-sm font-medium leading-6 text-gray-900">
+                  Village
+                </label>
+                <div className="mt-2">
+                  <select
+                    id="village"
+                    name="village"
+                    autoComplete="village"
+                    className="block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:max-w-xs sm:text-sm sm:leading-6"
+                  >
+                    <option>Kicukiro</option>
+                    <option>Gisozi</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className=" mt-6 flex items-center justify-end gap-x-6">
+            <button type="button" className="text-sm font-semibold leading-6 text-gray-900">
+              Cancel
+            </button>
+            <button
+              type="submit"
+              className="border border-solid rounded-md bg-[#164E63] px-3 py-2 text-sm font-semibold text-[#164E63] shadow-sm hover:bg-[#164E63] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            >
+              Save
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  );
+}
+
+export default AddChristian;
